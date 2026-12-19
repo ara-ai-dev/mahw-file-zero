@@ -1,0 +1,358 @@
+{
+  "version": 1,
+  "rooms": [
+    {
+      "id": "R3",
+      "name": "The Closed Room",
+      "lesson": "Erasing opens the way for the entity",
+      "cell_m": 2.5,
+      "player_start": [
+        0,
+        0,
+        0
+      ],
+      "entity_home": [
+        2,
+        0,
+        2
+      ],
+      "exit_cell": [
+        5,
+        0,
+        0
+      ],
+      "seed_absence": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          4,
+          0,
+          2
+        ],
+        [
+          5,
+          0,
+          2
+        ],
+        [
+          6,
+          0,
+          2
+        ]
+      ],
+      "pieces": [
+        {
+          "id": "gate_near",
+          "cells": [
+            [
+              2,
+              0,
+              1
+            ]
+          ],
+          "volume": 4,
+          "cost": 12,
+          "kind": "load"
+        },
+        {
+          "id": "gate_far",
+          "cells": [
+            [
+              6,
+              0,
+              1
+            ]
+          ],
+          "volume": 4,
+          "cost": 12,
+          "kind": "load"
+        },
+        {
+          "id": "hatch_a",
+          "cells": [
+            [
+              2,
+              0,
+              0
+            ]
+          ],
+          "volume": 2,
+          "cost": 5,
+          "kind": "light"
+        },
+        {
+          "id": "hatch_b",
+          "cells": [
+            [
+              3,
+              0,
+              0
+            ]
+          ],
+          "volume": 2,
+          "cost": 5,
+          "kind": "light"
+        },
+        {
+          "id": "hatch_c",
+          "cells": [
+            [
+              4,
+              0,
+              0
+            ]
+          ],
+          "volume": 2,
+          "cost": 5,
+          "kind": "light"
+        },
+        {
+          "id": "hatch_d",
+          "cells": [
+            [
+              6,
+              0,
+              0
+            ]
+          ],
+          "volume": 2,
+          "cost": 5,
+          "kind": "light"
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "name": "The Two Ways",
+      "lesson": "No erasure is always right: short and exposed, or long and safe",
+      "cell_m": 2.5,
+      "player_start": [
+        0,
+        0,
+        0
+      ],
+      "entity_home": [
+        0,
+        0,
+        2
+      ],
+      "exit_cell": [
+        6,
+        0,
+        0
+      ],
+      "seed_absence": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          4,
+          0,
+          2
+        ],
+        [
+          5,
+          0,
+          2
+        ],
+        [
+          6,
+          0,
+          2
+        ]
+      ],
+      "pieces": [
+        {
+          "id": "column_near",
+          "cells": [
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "volume": 4,
+          "cost": 9,
+          "kind": "load"
+        },
+        {
+          "id": "column_far",
+          "cells": [
+            [
+              5,
+              0,
+              1
+            ]
+          ],
+          "volume": 4,
+          "cost": 9,
+          "kind": "load"
+        },
+        {
+          "id": "slab_near",
+          "cells": [
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "volume": 3,
+          "cost": 5,
+          "kind": "light"
+        },
+        {
+          "id": "slab_far",
+          "cells": [
+            [
+              5,
+              0,
+              0
+            ]
+          ],
+          "volume": 3,
+          "cost": 5,
+          "kind": "light"
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "name": "The Crossing",
+      "lesson": "Connection matters more than size: you pass over the entity grid without reaching either room",
+      "cell_m": 2.5,
+      "player_start": [
+        2,
+        0,
+        0
+      ],
+      "entity_home": [
+        0,
+        0,
+        2
+      ],
+      "exit_cell": [
+        4,
+        0,
+        0
+      ],
+      "seed_absence": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          4,
+          0,
+          2
+        ]
+      ],
+      "pieces": [
+        {
+          "id": "wall_west",
+          "cells": [
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "volume": 4,
+          "cost": 10,
+          "kind": "load"
+        },
+        {
+          "id": "wall_east",
+          "cells": [
+            [
+              4,
+              0,
+              1
+            ]
+          ],
+          "volume": 4,
+          "cost": 10,
+          "kind": "load"
+        },
+        {
+          "id": "floor_0",
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "volume": 2,
+          "cost": 5,
+          "kind": "light"
+        },
+        {
+          "id": "floor_1",
+          "cells": [
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "volume": 2,
+          "cost": 5,
+          "kind": "light"
+        },
+        {
+          "id": "floor_2",
+          "cells": [
+            [
+              2,
+              0,
+              0
+            ]
+          ],
+          "volume": 2,
+          "cost": 5,
+          "kind": "light"
+        },
+        {
+          "id": "floor_3",
+          "cells": [
+            [
+              3,
+              0,
+              0
+            ]
+          ],
+          "volume": 2,
+          "cost": 5,
+          "kind": "light"
+        }
+      ]
+    }
+  ]
+}

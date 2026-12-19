@@ -1,0 +1,36 @@
+GDRE Tools v2.7.4
+Ubuntu 22.04.5 LTS 22.04, headless
+Opening file: /downloads/game.pck
+Loaded 33 imported files
+Detected Engine Version: 4.8.0
+Detected Bytecode Revision: 4.5.0-stable (ebc36a7)
+Successfully loaded PCK!
+Version: 4.8.0
+Verified 72 files, no errors detected!
+Extracted 72 files, no errors detected!
+Saved project config.
+
+
+********************************EXPORT REPORT********************************
+
+Totals:                                 
+Decompiled scripts:                     22
+Scripts not decompiled:                 0
+Imported resources for export session:  33
+Successfully converted:                 33
+Lossy:                                  4
+Rewrote metadata:                       10
+Non-importable conversions:             0
+Not converted:                          0
+Failed conversions:                     0
+-------------
+
+
+
+------------------------------------------------------------------------------------
+
+Use Godot editor version 4.8.0 to edit the project.
+
+*******************************************************************************
+
+Recovery finished in 00m00s
